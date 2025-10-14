@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+TestResults/
+Reports/
+*.user
+*.suo
+*.userosscache
+*.ide
